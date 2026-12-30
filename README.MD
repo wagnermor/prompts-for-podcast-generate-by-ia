@@ -79,7 +79,7 @@ Utilize os prompts dentro do link do `Notion` fornecido na parte de `Materiais` 
     </a>
     &nbsp;|&nbsp;
     <a
-        href="https://www.linkedin.com/in/felipe-exe">
+        href="https://www.linkedin.com/in/felipeaguiar-exe/">
         LinkedIn
     </a>
     &nbsp;|&nbsp;
